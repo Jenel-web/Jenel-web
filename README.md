@@ -10,32 +10,26 @@ Then I spent all my time automating the applying instead of just doing it.
 ```python
 jobs_applied = 0
 hours_spent_automating = "too many to count"
-hobbies = ["slice-of-life movies (Hikorazu Kore-eda is the GOAT)", "sleeping all day"]
+hobbies = ["Kore-eda films", "sleeping all day"]  # Hirokazu Kore-eda is the GOAT
 ```
- 
-<br>
  
 #### Tech Stack
  
-**Languages**<br>
+Languages<br>
 <img src="https://skillicons.dev/icons?i=java,py,ts,js,c,r" height="40" alt="Java, Python, TypeScript, JavaScript, C, R" />
  
-**Frontend**<br>
+Frontend<br>
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,flutter" height="40" alt="HTML, CSS, React, Next.js, Flutter" />
  
-**Backend and database**<br>
+Backend and database<br>
 <img src="https://skillicons.dev/icons?i=spring,fastapi,mysql,supabase" height="40" alt="Spring, FastAPI, MySQL, Supabase" />
  
-**Deploy and tools**<br>
+Deploy and tools<br>
 <img src="https://skillicons.dev/icons?i=vercel,git,github,figma" height="40" alt="Vercel, Git, GitHub, Figma" />
- 
-<br>
  
 #### Commits
  
 <img src="https://streak-stats.demolab.com?user=Jenel-web&theme=dark&background=0D1117&border=30363D&stroke=30363D&ring=A371F7&fire=A371F7&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A371F7&sideLabels=E6EDF3&dates=7D8590&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" height="160" alt="GitHub streak statistics" />
- 
-<br>
  
 Please hire me!
  
