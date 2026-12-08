@@ -10,7 +10,7 @@ Then I spent all my time automating the applying instead of just doing it.
 ```python
 jobs_applied = 0
 hours_spent_automating = "too many to count"
-hobbies = ["slice-of-life movies (Hirokazu Kore-eda is the GOAT)", "sleeping all day"]
+hobbies = ["slice-of-life movies (Hikorazu Kore-eda is the GOAT)", "sleeping all day"]
 ```
  
 <br>
